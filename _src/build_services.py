@@ -137,7 +137,9 @@ def detail(key, d, it, by_name):
             '</div></section>',
             '<main><div class="wrap dt">', f'<img class="dt-hero" src="../{it["img"]}" alt="{e(it["alt"])}">', f'<p class="intro">{e(dt["intro"])}</p>']
     if dt.get('gallery'):
-        out.append('<div class="gal">' + ''.join(f'<img loading="lazy" src="../{g}" alt="{e(it["name"])} 프로필 사진">' for g in dt['gallery']) + '</div>')
+        # 갤러리 항목: "경로" 문자열(아티스트, alt 자동) 또는 ["경로", "alt"]
+        gal = [(g, f'{it["name"]} 프로필 사진') if isinstance(g, str) else (g[0], g[1]) for g in dt['gallery']]
+        out.append('<div class="gal">' + ''.join(f'<img loading="lazy" src="../{s}" alt="{e(a)}">' for s, a in gal) + '</div>')
     for sec in dt['sections']:
         out.append(f'<h2>{e(sec["h"])}</h2>')
         if 'table' in sec:

@@ -5,6 +5,7 @@ https://makeateam.co.kr/event/sports-day.html
 https://makeateam.co.kr/event/laser-survival.html
 https://makeateam.co.kr/event/ar-mission-tour.html
 https://makeateam.co.kr/event/photo-booth.html
+https://makeateam.co.kr/event/personal-color.html
 https://makeateam.co.kr/staff/
 https://makeateam.co.kr/staff/field-team.html
 https://makeateam.co.kr/staff/photo-video.html
@@ -26,7 +27,6 @@ https://makeateam.co.kr/artist/jeongjeom.html
 https://makeateam.co.kr/artist/dumadi.html
 https://makeateam.co.kr/artist/samchi-igiri.html
 https://makeateam.co.kr/artist/otwo.html
-https://makeateam.co.kr/artist/han-byeongho.html
-https://makeateam.co.kr/artist/jueun.html
 https://makeateam.co.kr/artist/kissy.html
 https://makeateam.co.kr/rental/
+https://makeateam.co.kr/rental/instrument-rental.html
