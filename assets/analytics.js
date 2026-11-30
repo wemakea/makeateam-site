@@ -21,7 +21,8 @@
     var a = e.target && e.target.closest ? e.target.closest('a') : null;
     if (!a) return;
     var h = a.getAttribute('href') || '';
-    if (h.indexOf('pf.kakao.com') > -1) { gtag('event', 'kakao_chat_click', { page_path: location.pathname }); adsLead(); }
+    if (h.indexOf('pf.kakao.com') > -1 && h.indexOf('/friend') > -1) { gtag('event', 'kakao_channel_add', { page_path: location.pathname }); }
+    else if (h.indexOf('pf.kakao.com') > -1) { gtag('event', 'kakao_chat_click', { page_path: location.pathname }); adsLead(); }
     else if (h.indexOf('mailto:') === 0) { gtag('event', 'email_click', { page_path: location.pathname }); adsLead(); }
     else if (h.indexOf('tel:') === 0) { gtag('event', 'phone_click', { page_path: location.pathname }); adsLead(); }
   }, true);
