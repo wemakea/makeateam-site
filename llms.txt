@@ -26,4 +26,4 @@
 - [송년회 공연·프로그램 구성](https://makeateam.co.kr/guide/year-end-party.html): 순서별 공연 배치, 참여형·감상형 비교, 장소·인원별 준비와 섭외 체크리스트
 
 ## 블로그
-- [메이커팀 블로그](http://blog.makeateam.co.kr/): 행사 준비 정보
+- [메이커팀 블로그](https://blog.makeateam.co.kr/): 행사 준비 정보
