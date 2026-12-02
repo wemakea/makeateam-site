@@ -61,8 +61,8 @@ def page(key, d):
         out.append('<article class="item">'
                    f'<img loading="lazy" src="../{it["img"]}" alt="{e(it["alt"])}">'
                    '<div>' + title + (f'<p class="sub">{e(it["sub"])}</p>' if it.get('sub') else '') + f'<p class="one">{e(it["one"])}</p><dl>'
-                   f'<dt>{e(lb[0])}</dt><dd>{e(", ".join(it["fit"]))}</dd>'
-                   f'<dt>{e(lb[1])}</dt><dd><ul>' + ''.join(f'<li>{e(h)}</li>' for h in it['how']) + '</ul></dd>'
+                   f'<dt>{e(it.get("labels", lb)[0])}</dt><dd>{e(", ".join(it["fit"]))}</dd>'
+                   f'<dt>{e(it.get("labels", lb)[1])}</dt><dd><ul>' + ''.join(f'<li>{e(h)}</li>' for h in it['how']) + '</ul></dd>'
                    + (f'<dt>{e(it.get("career_label", "주요 무대"))}</dt><dd><ul>' + ''.join(f'<li>{e(c)}</li>' for c in it['career'][:3]) + '</ul></dd>' if it.get('career') else '') + '</dl>'
                    '<div class="links">' + (f'<a href="{it["slug"]}.html">자세히 보기</a>' if it.get('slug') else '') + f'<a href="../#contact">{e(it["name"])} {"섭외 " if d.get("kind") == "artist" else ""}문의</a></div></div></article>')
     if d['more']:

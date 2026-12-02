@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://makeateam.co.kr/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://makeateam.co.kr/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://makeateam.co.kr/event/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://makeateam.co.kr/staff/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://makeateam.co.kr/guide/</loc><lastmod>2026-12-02</lastmod></url>
@@ -18,7 +18,7 @@
   <url><loc>https://makeateam.co.kr/performance/calligraphy-performance.html</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://makeateam.co.kr/performance/calligraphy-class.html</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://makeateam.co.kr/event/photo-booth.html</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://makeateam.co.kr/artist/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://makeateam.co.kr/artist/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://makeateam.co.kr/artist/yoon-minhye.html</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://makeateam.co.kr/artist/blujin.html</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://makeateam.co.kr/artist/lil-jaewoo.html</loc><lastmod>2026-11-27</lastmod></url>
@@ -36,10 +36,14 @@
   <url><loc>https://makeateam.co.kr/artist/dumadi.html</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://makeateam.co.kr/artist/samchi-igiri.html</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://makeateam.co.kr/artist/otwo.html</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://makeateam.co.kr/artist/kissy.html</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://makeateam.co.kr/artist/kissy.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://makeateam.co.kr/performance/media-magic.html</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://makeateam.co.kr/stage/projection-mapping.html</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://makeateam.co.kr/event/personal-color.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://makeateam.co.kr/rental/instrument-rental.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://makeateam.co.kr/staff/protocol-staff.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url>
+    <loc>https://makeateam.co.kr/artist/jo-beomsik.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
 </urlset>
