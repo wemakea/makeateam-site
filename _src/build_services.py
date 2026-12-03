@@ -7,7 +7,7 @@ import json, html, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://makeateam.co.kr'
 data = json.load(open(os.path.join(ROOT, '_src', 'services.json'), encoding='utf-8'))
-NAV = [('performance', '공연'), ('artist', '아티스트'), ('staff', '행사 인력'), ('event', '행사 프로그램')]  # 무대·렌탈은 2026-12-03 이상기획(idealplan.co.kr)으로 이관
+NAV = [('performance', '공연'), ('artist', '아티스트'), ('staff', '행사 인력'), ('event', '행사 프로그램'), ('rental', '장비 렌탈')]  # 무대·물품 렌탈은 2026-12-03 이상기획(idealplan.co.kr)으로 이관, 수신기·악기는 메이커팀(상훈님 12/3 15:16)
 e = lambda s: html.escape(s, quote=True)
 
 
