@@ -40,6 +40,7 @@
     if (h.indexOf('pf.kakao.com') > -1 && h.indexOf('/friend') > -1) { gtag('event', 'kakao_channel_add', { page_path: location.pathname }); }
     else if (h.indexOf('pf.kakao.com') > -1) { gtag('event', 'kakao_chat_click', { page_path: location.pathname }); adsLead(); nvConv('custom001'); }
     else if (h.indexOf('tel:') === 0) { gtag('event', 'phone_click', { page_path: location.pathname }); adsLead(); nvConv('custom002'); }
+    else if (h.indexOf('mailto:') === 0 && h.indexOf('%ED%98%91%EB%A0%A5%ED%8C%80') > -1) { gtag('event', 'partner_apply_click', { page_path: location.pathname }); }  // 협력팀 지원 메일은 고객 문의 전환에서 뺌
     else if (h.indexOf('mailto:') === 0) { gtag('event', 'email_click', { page_path: location.pathname }); adsLead(); nvConv('custom003'); }
     else if (h.indexOf('sms:') === 0) { gtag('event', 'sms_click', { page_path: location.pathname }); adsLead(); nvConv('custom004'); }
   }, true);
