@@ -1,7 +1,4 @@
-https://makeateam.co.kr/stage/
-https://makeateam.co.kr/stage/projection-mapping.html
 https://makeateam.co.kr/event/
-https://makeateam.co.kr/event/sports-day.html
 https://makeateam.co.kr/event/laser-survival.html
 https://makeateam.co.kr/event/ar-mission-tour.html
 https://makeateam.co.kr/event/photo-booth.html
@@ -30,5 +27,3 @@ https://makeateam.co.kr/artist/samchi-igiri.html
 https://makeateam.co.kr/artist/otwo.html
 https://makeateam.co.kr/artist/kissy.html
 https://makeateam.co.kr/artist/jo-beomsik.html
-https://makeateam.co.kr/rental/
-https://makeateam.co.kr/rental/instrument-rental.html
