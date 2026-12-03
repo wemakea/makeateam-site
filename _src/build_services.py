@@ -10,6 +10,12 @@ data = json.load(open(os.path.join(ROOT, '_src', 'services.json'), encoding='utf
 NAV = [('performance', '공연'), ('artist', '아티스트'), ('staff', '행사 인력'), ('event', '행사 프로그램'), ('rental', '장비 렌탈')]  # 무대·물품 렌탈은 2026-12-03 이상기획(idealplan.co.kr)으로 이관, 수신기·악기는 메이커팀(상훈님 12/3 15:16)
 e = lambda s: html.escape(s, quote=True)
 
+# 화면 오른쪽 아래 카카오톡 상담 버튼 (모든 페이지 공통 — 메인 index.html의 .mt-kakao와 같은 모양, 2026-12-03 메이커팀문의맨 요청)
+FAB = ('<a class="mt-kakao" href="https://pf.kakao.com/_xoTWvX/chat" target="_blank" rel="noopener" aria-label="카카오톡으로 문의하기" '
+       'title="상담 평일 09:00~18:00, 그 밖의 시간에는 AI 상담원이 먼저 답해 드립니다">'
+       '<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.84 1.86 5.33 4.66 6.75L5.7 21.3c-.1.37.3.66.62.45l4.2-2.78c.49.05.98.08 1.48.08 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg><span>카톡 문의</span></a>')
+HOURS = '<p class="hours">카카오톡 상담은 평일 09:00~18:00입니다. 그 밖의 시간에는 AI 상담원이 먼저 답해 드립니다.</p>'
+
 
 def page(key, d):
     url = f"{BASE}/{d['path']}/"
@@ -74,10 +80,10 @@ def page(key, d):
     out += ['</div></main>',
             '<section class="cta"><div class="wrap"><strong>행사 날짜와 장소만 알려 주세요</strong>'
             '<p>규모와 필요한 구성을 확인한 뒤 견적과 운영 계획을 보내드립니다. 계약과 세금계산서는 주식회사 위메이커 명의로 처리합니다.</p>'
-            '<a href="../#contact">문의하기</a><a class="kakao" href="https://pf.kakao.com/_xoTWvX/chat" target="_blank" rel="noopener">카카오톡 문의</a></div></section>',
+            '<a href="../#contact">문의하기</a><a class="kakao" href="https://pf.kakao.com/_xoTWvX/chat" target="_blank" rel="noopener">카카오톡 문의</a>' + HOURS + '</div></section>',
             '<footer><div class="wrap">메이커팀은 주식회사 위메이커가 운영합니다. 부산 본사, 서울 지사. 이메일 mat@wma.co.kr. '
             '<a href="../">홈</a> <a href="../guide/">행사 준비 가이드</a> <a href="https://blog.makeateam.co.kr/">블로그</a> <a href="../privacy.html">개인정보 처리방침</a></div></footer>',
-            '</body>', '</html>', '']
+            FAB, '</body>', '</html>', '']
     os.makedirs(os.path.join(ROOT, d['path']), exist_ok=True)
     open(os.path.join(ROOT, d['path'], 'index.html'), 'w', encoding='utf-8').write('\n'.join(out))
     return url
@@ -102,10 +108,10 @@ def header(key):
 
 TAIL = ['<section class="cta"><div class="wrap"><strong>행사 날짜와 장소만 알려 주세요</strong>'
         '<p>규모와 필요한 구성을 확인한 뒤 견적과 운영 계획을 보내드립니다. 계약과 세금계산서는 주식회사 위메이커 명의로 처리합니다.</p>'
-        '<a href="../#contact">문의하기</a><a class="kakao" href="https://pf.kakao.com/_xoTWvX/chat" target="_blank" rel="noopener">카카오톡 문의</a></div></section>',
+        '<a href="../#contact">문의하기</a><a class="kakao" href="https://pf.kakao.com/_xoTWvX/chat" target="_blank" rel="noopener">카카오톡 문의</a>' + HOURS + '</div></section>',
         '<footer><div class="wrap">메이커팀은 주식회사 위메이커가 운영합니다. 부산 본사, 서울 지사. 이메일 mat@wma.co.kr. '
         '<a href="../">홈</a> <a href="../guide/">행사 준비 가이드</a> <a href="https://blog.makeateam.co.kr/">블로그</a> <a href="../privacy.html">개인정보 처리방침</a></div></footer>',
-        '</body>', '</html>', '']
+        FAB, '</body>', '</html>', '']
 
 
 def detail(key, d, it, by_name):

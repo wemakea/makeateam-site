@@ -39,3 +39,6 @@ summary h3{display:inline;margin:0;font-size:inherit;font-weight:inherit;line-he
 footer{background:#000000;color:#9a9a9a;font-size:14px;line-height:1.8}
 footer div{max-width:1280px;margin:0 auto;box-sizing:border-box;padding:36px clamp(16px,4vw,40px)}
 footer a{color:#ffffff}
+
+/* 휴대폰에서 상단 메뉴가 화면 밖으로 밀리지 않게 (2026-12-03) */
+@media (max-width:480px){.bar{gap:12px}.bar nav{gap:14px;flex-shrink:0}.bar nav a{font-size:14px}.bar>a img{height:22px !important}}
