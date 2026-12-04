@@ -41,4 +41,5 @@ footer div{max-width:1280px;margin:0 auto;box-sizing:border-box;padding:36px cla
 footer a{color:#ffffff}
 
 /* 휴대폰에서 상단 메뉴가 화면 밖으로 밀리지 않게 (2026-12-03) */
-@media (max-width:480px){.bar{gap:12px}.bar nav{gap:14px;flex-shrink:0}.bar nav a{font-size:14px}.bar>a img{height:22px !important}}
+@media (max-width:480px){.bar{gap:12px}.bar nav{gap:14px;flex-shrink:0}.bar nav a{font-size:14px;padding:9px 0}.bar>a img{height:22px !important}}
+@media (max-width:360px){.bar>a img{height:18px !important}.bar nav{gap:12px}}
