@@ -28,7 +28,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 @media (max-width: 1100px){.mt-works{grid-template-columns:repeat(3,1fr) !important}}
 @media (max-width: 860px){.mt-artists{flex-direction:column !important;align-items:stretch !important}.mt-artists>div:first-child{flex:none !important}}
 @media (max-width: 560px){.mt-works{grid-template-columns:repeat(2,1fr) !important}.mt-artist-grid{grid-template-columns:repeat(3,1fr) !important}}
+.mt-menu{display:none}
+.mt-kakao{font-family:'Pretendard',-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+@media (max-width: 760px){header{position:relative}.mt-menu{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;margin-right:-10px;padding:0;background:none;border:0;color:#ffffff;cursor:pointer}.mt-nav.open{display:flex !important;position:absolute;left:0;right:0;top:76px;z-index:60;flex-direction:column;gap:0 !important;margin:0 !important;padding:4px clamp(16px,4vw,40px) 12px;background:#000000;border-top:1px solid #212121;font-size:17px !important}.mt-nav.open a{padding:14px 0;border-bottom:1px solid #212121}.mt-nav.open a:last-child{border-bottom:0}.mt-kakao{width:52px;height:52px !important;padding:0 !important;justify-content:center;border-radius:50% !important}.mt-kakao span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.mt-kakao svg{width:24px;height:24px}footer>div{padding-bottom:96px !important}}
 @media (max-width: 420px){header img[alt="MAKE A TEAM"]{height:20px !important}header>div{gap:12px !important}header a[href="#contact"]{padding:0 14px !important;font-size:14px !important}}
+@media (max-width: 360px){header img[alt="MAKE A TEAM"]{height:16px !important}header>div{gap:8px !important}header a[href="#contact"]{padding:0 10px !important}}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 a:focus-visible,button:focus-visible{outline:2px solid #FEE500;outline-offset:2px}
 </style>
@@ -272,7 +276,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #FEE500;outline-offset:2p
 <header style="background: #000000; color: #ffffff">
 <div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 0 clamp(16px, 4vw, 40px); height: 76px; display: flex; align-items: center; gap: 28px">
 <a href="#top" aria-label="메이커팀 처음으로" style="display: flex"><img src="assets/logo/h2_white.svg" alt="MAKE A TEAM" style="height: 26px; width: auto"></a>
-<nav class="mt-nav" aria-label="주요 메뉴" style="display: flex; gap: 34px; margin-left: auto; font-size: 15px; font-weight: 700">
+<nav class="mt-nav" id="mt-nav" aria-label="주요 메뉴" style="display: flex; gap: 34px; margin-left: auto; font-size: 15px; font-weight: 700">
 <a href="performance/" style="color: #ffffff; text-decoration: none">공연</a>
 <a href="artist/" style="color: #ffffff; text-decoration: none">아티스트</a>
 <a href="staff/" style="color: #ffffff; text-decoration: none">인력 섭외</a>
@@ -281,6 +285,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #FEE500;outline-offset:2p
 <a href="guide/" style="color: #ffffff; text-decoration: none">행사 가이드</a>
 </nav>
 <a href="#contact" style="display: inline-flex; align-items: center; height: 40px; padding: 0 18px; background: #ffffff; color: #000000; font-size: 15px; font-weight: 700; text-decoration: none; margin-left: auto">문의하기</a>
+<button class="mt-menu" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mt-nav"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></button>
 </div>
 </header>
 
@@ -354,9 +359,9 @@ a:focus-visible,button:focus-visible{outline:2px solid #FEE500;outline-offset:2p
 <h2 style="margin: 0; font-size: clamp(22px, 2.4vw, 28px); font-weight: 700; letter-spacing: -0.02em">현장 기록</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 8px">
 <img loading="lazy" src="assets/img/team-strings.jpg" alt="야외 무대에서 연주하는 현악 앙상블" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover">
-<img loading="lazy" src="assets/img/staff-protocol.jpg" alt="기념식장에서 내빈을 맞는 의전 도우미" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover">
+<img loading="lazy" src="assets/img/ar-mission-tour.jpg" alt="스마트폰으로 AR 미션을 진행하는 참가자" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover">
 <img loading="lazy" src="assets/img/g-dj.jpg" alt="DJ 컨트롤러를 다루는 손" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover">
-<img loading="lazy" src="assets/img/staff-guide.jpg" alt="체험 부스에서 참가자를 안내하는 진행요원" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover">
+<img loading="lazy" src="assets/img/instrument-rental.jpg" alt="공연 전 무대에 세팅한 드럼·키보드 등 렌탈 악기" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover">
 <img loading="lazy" src="assets/img/perf-media-magic.jpg" alt="스크린 영상과 함께하는 미디어 매직 퍼포먼스" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover">
 <img loading="lazy" src="assets/img/g-laser.jpg" alt="야외 잔디밭에서 진행한 레이저 서바이벌 팀빌딩" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover">
 <img loading="lazy" src="assets/img/team-gugak.jpg" alt="거리 축제에서 공연하는 풍물패" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover">
@@ -392,14 +397,6 @@ a:focus-visible,button:focus-visible{outline:2px solid #FEE500;outline-offset:2p
 <div style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 16px">
 <div style="font-size: 15px; font-weight: 700">CONTACT</div>
 <h2 style="margin: 0; font-size: clamp(30px, 3.6vw, 44px); font-weight: 700; line-height: 1.25; letter-spacing: -0.02em">필요한 팀,<br>빈칸만 알려주세요.</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.8; color: #cfcfcf">문의 전에 아래 다섯 가지를 알려주시면 견적이 빨라집니다. 모르는 항목은 비워두셔도 됩니다.</p>
-<div style="display: flex; flex-direction: column; border-top: 1px solid #3b3b3b; margin-top: 6px">
-<div style="padding: 14px 0; border-bottom: 1px solid #3b3b3b; font-size: 16px; font-weight: 700">행사 날짜</div>
-<div style="padding: 14px 0; border-bottom: 1px solid #3b3b3b; font-size: 16px; font-weight: 700">참석자 규모</div>
-<div style="padding: 14px 0; border-bottom: 1px solid #3b3b3b; font-size: 16px; font-weight: 700">실내, 실외 여부</div>
-<div style="padding: 14px 0; border-bottom: 1px solid #3b3b3b; font-size: 16px; font-weight: 700">전날 설치 가능 여부</div>
-<div style="padding: 14px 0; border-bottom: 1px solid #3b3b3b; font-size: 16px; font-weight: 700">사용할 수 있는 전기 용량</div>
-</div>
 <a href="https://pf.kakao.com/_xoTWvX/chat" target="_blank" rel="noopener" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; height: 52px; padding: 0 22px; margin-top: 8px; background: #FEE500; color: #000000; font-size: 16px; font-weight: 700; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.84 1.86 5.33 4.66 6.75L5.7 21.3c-.1.37.3.66.62.45l4.2-2.78c.49.05.98.08 1.48.08 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg>카카오톡으로 문의하기</a>
 <div style="font-size: 15px; line-height: 1.9; color: #cfcfcf">카카오톡 채널 메이커팀 <a href="https://pf.kakao.com/_xoTWvX/friend" target="_blank" rel="noopener" style="margin-left: 6px; color: #ffffff; font-weight: 700">채널 추가</a><br>이메일 <a href="mailto:mat@wma.co.kr?subject=%5B%EB%A9%94%EC%9D%B4%EC%BB%A4%ED%8C%80%5D%20%ED%96%89%EC%82%AC%20%EB%AC%B8%EC%9D%98" style="color: #ffffff; font-weight: 700">mat@wma.co.kr</a><br>상담 시간 평일 09:00 ~ 18:00<br>그 밖의 시간에는 카카오톡 AI 상담원이 먼저 답해 드립니다.<br>전화 상담을 원하시면 연락처를 남겨 주세요. 담당자가 전화드립니다.</div>
 </div>
@@ -457,6 +454,9 @@ a:focus-visible,button:focus-visible{outline:2px solid #FEE500;outline-offset:2p
       .then(function () { btn.disabled = false; btn.textContent = '문의 보내기'; });
   });
 })();
+</script>
+<script>
+(function(){var b=document.querySelector('.mt-menu'),n=document.getElementById('mt-nav');if(!b||!n)return;function set(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기');}b.addEventListener('click',function(){set(!n.classList.contains('open'));});n.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){set(false);b.focus();}});})();
 </script>
 <a class="mt-kakao" href="https://pf.kakao.com/_xoTWvX/chat" target="_blank" rel="noopener" aria-label="카카오톡으로 문의하기" title="상담 평일 09:00~18:00, 그 밖의 시간에는 AI 상담원이 먼저 답해 드립니다" style="position: fixed; right: 20px; bottom: 20px; z-index: 50; display: inline-flex; align-items: center; gap: 8px; height: 52px; padding: 0 20px; border-radius: 26px; background: #FEE500; color: #000000; font-size: 15px; font-weight: 700; text-decoration: none; box-shadow: 0 2px 10px rgba(0,0,0,.25)"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.84 1.86 5.33 4.66 6.75L5.7 21.3c-.1.37.3.66.62.45l4.2-2.78c.49.05.98.08 1.48.08 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg><span>카톡 문의</span></a>
 </body>
