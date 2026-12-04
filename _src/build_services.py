@@ -139,7 +139,9 @@ def detail(key, d, it, by_name):
     out += [header(key),
             '<section class="hero"><div class="wrap">',
             f'<p class="crumb"><a href="../">메이커팀</a> › <a href="./">{e(d["title"])}</a> › {e(it["name"])}</p>',
-            f'<div class="en">{e(d["en"])}</div><h1>{e(it["name"])}</h1><p>{e(it["one"])}</p>',
+            f'<div class="en">{e(d["en"])}</div><h1>{e(it["name"])}</h1>'
+            + (f'<p class="tag">{e(it["tagline"])}</p>' if it.get('tagline') else '')  # 이름 아래 한 줄 (본인 요청 표기, 예: Wim Hoste)
+            + f'<p>{e(it["one"])}</p>',
             '</div></section>',
             '<main><div class="wrap dt">', f'<img class="dt-hero" src="../{it["img"]}" alt="{e(it["alt"])}">', f'<p class="intro">{e(dt["intro"])}</p>']
     if dt.get('gallery'):
