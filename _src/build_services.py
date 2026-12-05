@@ -32,6 +32,8 @@ def page(key, d):
                 "provider": {"@type": "Organization", "name": "메이커팀 MAKE A TEAM", "url": BASE + "/"},
                 "areaServed": "KR"})}
             for i, it in enumerate(d['items'] + d['more'])]}]}
+    if d.get('faq'):  # 분야 페이지 자주 묻는 질문 (AI 답변·검색 노출용, 12/5)
+        ld['@graph'].append({"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in d['faq']]})
     nav = ''.join(f'<a href="../{p}/"' + (' aria-current="page"' if p == key else '') + f'>{e(t)}</a>' for p, t in NAV)
     out = [
         '<!doctype html>', '<html lang="ko">', '<head>', '<meta charset="utf-8">',
@@ -77,6 +79,9 @@ def page(key, d):
                    + '</div>'
                    + (f'<p style="margin-top:24px">준비 방법은 <a href="{d["guide"]["href"]}" style="font-weight:700">{e(d["guide"]["text"])}</a>에서 볼 수 있습니다.</p>' if d.get('guide') else '')
                    + '</section>')
+    if d.get('faq'):
+        out.append('<section class="cfaq"><h2>자주 묻는 질문</h2>'
+                   + ''.join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in d['faq']) + '</section>')
     out += ['</div></main>',
             '<section class="cta"><div class="wrap"><strong>행사 날짜와 장소만 알려 주세요</strong>'
             '<p>규모와 필요한 구성을 확인한 뒤 견적과 운영 계획을 보내드립니다. 계약과 세금계산서는 주식회사 위메이커 명의로 처리합니다.</p>'

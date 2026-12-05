@@ -10,9 +10,9 @@
 
 ## 주요 페이지
 - [메이커팀 홈](https://makeateam.co.kr/): 서비스 분야, 진행 순서, 자주 묻는 질문, 문의
-- [행사 프로그램](https://makeateam.co.kr/event/): [레이저 서바이벌 팀빌딩](https://makeateam.co.kr/event/laser-survival.html), [AR 미션·스탬프 투어](https://makeateam.co.kr/event/ar-mission-tour.html), [행사 포토부스](https://makeateam.co.kr/event/photo-booth.html), [퍼스널컬러 진단 키오스크](https://makeateam.co.kr/event/personal-color.html), [프로젝션 매핑·미디어 아트](https://makeateam.co.kr/event/projection-mapping.html), 천문 관측 체험, AI 분석 팀빌딩 프로그램
+- [행사 프로그램](https://makeateam.co.kr/event/): [레이저 서바이벌 팀빌딩](https://makeateam.co.kr/event/laser-survival.html)(행사 장소로 출장 설치, 전국), [AR 미션·스탬프 투어](https://makeateam.co.kr/event/ar-mission-tour.html), [행사 포토부스](https://makeateam.co.kr/event/photo-booth.html)(부산·경남 출장), [퍼스널컬러 진단 키오스크](https://makeateam.co.kr/event/personal-color.html), [프로젝션 매핑·미디어 아트](https://makeateam.co.kr/event/projection-mapping.html), 천문 관측 체험, AI 분석 팀빌딩 프로그램
 - [공연 섭외](https://makeateam.co.kr/performance/): 국악·전통 공연, 클래식·앙상블 연주, 팝페라·성악 축하공연, K-POP 댄스 퍼포먼스, 마술 공연, [미디어 매직 퍼포먼스](https://makeateam.co.kr/performance/media-magic.html), 밴드·어쿠스틱 라이브, 비보이, 라이브 캘리그라피 퍼포먼스, 한글 캘리그라피 체험, 뮤지컬 갈라, 사일런트 디스코
-- [아티스트 섭외](https://makeateam.co.kr/artist/): 장르별(발라드·R&B 보컬, 싱어송라이터·어쿠스틱, 록, 힙합, DJ, MC·사회자) 협력 아티스트 프로필과 무대 이력. 황가람, 정점, BluJin, 윤민혜, 두마디, 삼치와 이기리, 오뮤오, ZIMIN, 릴재우, OTWO, DJ 키시, MC 조범식, 외국인 MC Wim Hoste(영어·불어·네덜란드어 진행)
+- [아티스트 섭외](https://makeateam.co.kr/artist/): 부산·서울 행사 MC·사회자와 축하공연 아티스트 섭외. 장르별(발라드·R&B 보컬, 싱어송라이터·어쿠스틱, 록, 힙합, DJ, MC·사회자) 협력 아티스트 프로필과 무대 이력. 황가람, 정점, BluJin, 윤민혜, 두마디, 삼치와 이기리, 오뮤오, ZIMIN, 릴재우, OTWO, DJ 키시, MC 조범식, 외국인 MC Wim Hoste(영어·불어·네덜란드어 진행)
 - [행사 인력](https://makeateam.co.kr/staff/): 진행요원·현장 운영팀(슈퍼바이저·조장·경력 스태프), [의전 도우미](https://makeateam.co.kr/staff/protocol-staff.html), VIP 의전·공항 영접, 행사 통역(순차·수행·동시통역사), 전시·박람회 부스 인력, 사진·영상 기록, 설치·철수
 - [장비 렌탈](https://makeateam.co.kr/rental/): 무선 가이드·통역 수신기(투어·견학·국제회의), [행사 악기 렌탈](https://makeateam.co.kr/rental/instrument-rental.html)(클래식·국악·밴드 악기 배송·설치·회수)
 - [행사 준비 가이드](https://makeateam.co.kr/guide/): 행사 준비 방법 모음
