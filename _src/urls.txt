@@ -6,6 +6,7 @@ https://makeateam.co.kr/event/personal-color.html
 https://makeateam.co.kr/event/projection-mapping.html
 https://makeateam.co.kr/staff/
 https://makeateam.co.kr/staff/protocol-staff.html
+https://makeateam.co.kr/staff/airport-greeting.html
 https://makeateam.co.kr/staff/field-team.html
 https://makeateam.co.kr/staff/photo-video.html
 https://makeateam.co.kr/performance/
@@ -28,6 +29,8 @@ https://makeateam.co.kr/artist/samchi-igiri.html
 https://makeateam.co.kr/artist/otwo.html
 https://makeateam.co.kr/artist/kissy.html
 https://makeateam.co.kr/artist/jo-beomsik.html
+https://makeateam.co.kr/artist/park-jieun.html
 https://makeateam.co.kr/artist/wim-hoste.html
 https://makeateam.co.kr/rental/
+https://makeateam.co.kr/rental/hologram-display.html
 https://makeateam.co.kr/rental/instrument-rental.html
