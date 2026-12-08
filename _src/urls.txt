@@ -34,3 +34,4 @@ https://makeateam.co.kr/artist/wim-hoste.html
 https://makeateam.co.kr/rental/
 https://makeateam.co.kr/rental/hologram-display.html
 https://makeateam.co.kr/rental/instrument-rental.html
+https://makeateam.co.kr/rental/it-equipment.html
