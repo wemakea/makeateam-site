@@ -21,6 +21,7 @@
 - [기업 행사 공연 고르는 법](https://makeateam.co.kr/guide/performance.html): 개소식·준공식·창립기념식·송년회·축제별 공연과 섭외 순서
 - [진행요원·안전요원 인원 정하기](https://makeateam.co.kr/guide/staff.html): 역할별 인력 구성과 1천 명 이상 행사의 안전관리 의무
 - [송년회 공연·프로그램 구성](https://makeateam.co.kr/guide/year-end-party.html): 순서별 공연 배치, 참여형·감상형 비교, 장소·인원별 준비와 섭외 체크리스트
+- [행사 의전 준비](https://makeateam.co.kr/guide/protocol.html): VIP 동선 구간별 준비물, 식순으로 의전 도우미 인원 세기, 진행요원·경호와의 역할 구분, 리허설·체크리스트
 
 ## 블로그
 - [메이커팀 블로그](https://blog.makeateam.co.kr/): 행사 준비 정보
