@@ -638,6 +638,14 @@
         "도착·출국 일시와 공항",
         "차량·숙소 등 이동 계획"
        ]
+      },
+      {
+       "h": "영문 안내서",
+       "p": "해외 손님께 미리 보내기 좋은 영문 안내서입니다. 운영 공항, 서비스 종류, 입국과 출국 진행 순서, 예약 방법을 2쪽에 담았습니다.",
+       "link": [
+        "assets/doc/MAKE_A_TEAM_Airport_Meet_and_Greet.pdf",
+        "English brochure (PDF)"
+       ]
       }
      ],
      "faq": [

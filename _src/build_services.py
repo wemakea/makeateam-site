@@ -164,6 +164,8 @@ def detail(key, d, it, by_name):
                 out.append(f'<{tag}>' + ''.join(f'<li>{e(x)}</li>' for x in sec[tag]) + f'</{tag}>')
         if 'p' in sec:
             out.append(f'<p>{e(sec["p"])}</p>')
+        if 'link' in sec:  # 내려받기 링크 ["경로", "문구"] (예: 공항 영접 영문 안내서 PDF)
+            out.append(f'<div class="rel"><a href="../{e(sec["link"][0])}" download>{e(sec["link"][1])}</a></div>')
     out.append('<h2>자주 묻는 질문</h2>')
     out += [f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in dt['faq']]
     rel = [by_name[n] for n in dt.get('related', []) if n in by_name and by_name[n].get('slug')]
